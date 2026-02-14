@@ -1,0 +1,276 @@
+img {
+    max-width: 100%;
+    height: auto;
+}
+body {
+    margin: 0;
+    font-family: "Oswald", sans-serif;
+}
+.header {
+    background-image: url("header.jpg");
+    height: 69px;
+    background-size: cover;
+}
+.header-text {
+    width: 300px;
+    font-size: 23px;
+    font-weight: 700;
+    font-style: italic;
+    color: rgb(0, 0, 0);
+    text-align: right;
+    float: right;
+    letter-spacing: 3px;
+    border-left: 5px solid transparent; 
+    background-image: linear-gradient(to right, rgba(255, 131, 249, 0.5), rgba(255, 255, 255, 0)); 
+    background-clip: padding-box;
+    
+}
+.header-text span {
+    color: rgb(179, 0, 155);
+}
+.nav-cont {
+    display: flex;
+}
+.navigation {
+    height: 500px;
+}
+.nav-head {
+    font-size: 50px;
+    font-weight: 700;
+    text-align: center;
+}
+.nav-head span {
+    color: rgb(41, 94, 31);
+}
+.nav {
+    margin-left: 20px;
+    width: 50%;
+}
+.nav-text span{
+    color: rgb(255, 172, 230);
+}
+.s {
+    margin-top: 10px;
+    margin: 15px 0;
+    transition: transform 0.2s ease;
+}
+.ss {
+    font-size: 20px;
+    font-weight: 500;
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s linear;
+}
+.ss:hover:hover {
+    color: darkgreen;
+}
+.s:hover {
+    transform: translateX(10px);
+}
+.feb {
+    background-image: url("feb.jpg");
+    background-size: cover;
+    height: 100vh;
+}
+.container {
+    width: 55%;
+}
+.feb-title {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-bottom: 20px;
+    padding-top: 20px;
+    font-family: "Open Sans", sans-serif;
+}
+.feb-text {
+    font-size: 18px;
+    font-weight: 400;
+    color: rgb(75, 75, 75);
+    text-align: left;
+    font-family: "Open Sans", sans-serif;
+    padding-left: 15px;
+}
+.ab {
+    height: 1000px;
+}
+.cont {
+    display: flex;
+}
+.ky {
+    width: 50%;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.name {
+    font-size: 40px;
+    font-weight: 800;
+    color: rgb(255, 135, 225);
+    margin-bottom: 10px;
+    background-color: rgb(255, 255, 255);
+}
+.image {
+    -webkit-box-shadow: 23px 24px 26px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 23px 24px 26px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 23px 24px 26px -2px rgba(34, 60, 80, 0.2);
+    outline: 2px solid rgb(255, 135, 225); /* розовая обводка снаружи */
+    outline-offset: 3px;
+}
+.little {
+    display: flex; 
+    padding-left: 15px;
+}
+.ky-text {
+    margin-left: 30px;
+    font-size: 20px;
+    font-family: "Open Sans", sans-serif;
+    text-align: right;
+    color: rgb(68, 68, 68);
+    padding-right: 5px;
+    font-weight: 500;
+}
+.onas {
+    text-align: center;
+    font-size: 50px;
+    color: rgb(68, 68, 68);
+    font-weight: 600;
+}
+.line {
+    width: 70%;
+    border-bottom: 2px solid rgb(255, 135, 225);
+    margin-left: 200px;
+}
+
+
+
+
+
+/* ========== АДАПТАЦИЯ ПОД ПЛАНШЕТЫ ========== */
+@media (max-width: 1000px) {
+    .container {
+        width: 80%; /* Контейнер с текстом становится шире на планшетах */
+    }
+
+    .feb-title {
+        font-size: 35px; /* Немного уменьшаем заголовок */
+    }
+
+    .little {
+        flex-direction: column; /* Фото и текст друг под другом */
+        align-items: center;
+        padding-left: 0;
+    }
+
+    .ky-text {
+        margin-left: 0;
+        margin-top: 20px;
+        text-align: center; /* Выравниваем текст по центру */
+        padding: 0 15px;
+    }
+
+    .line {
+        margin-left: 15%; /* Центрируем линию */
+        width: 70%;
+    }
+}
+
+/* ========== АДАПТАЦИЯ ПОД ТЕЛЕФОНЫ ========== */
+@media (max-width: 768px) {
+    .header-text {
+        width: 100%; /* Растягиваем розовый фон на всю ширину */
+        text-align: center; /* Текст по центру */
+        float: none; /* Убираем обтекание */
+        border-left: none;
+        background-image: linear-gradient(to right, rgba(255, 131, 249, 0.5), rgba(255, 131, 249, 0.2)); /* Градиент на всю ширину */
+        font-size: 20px; /* Немного уменьшаем шрифт */
+    }
+
+    /* Навигация */
+    .nav-cont {
+        flex-direction: column; /* Ставим навигацию и цветок в колонку */
+    }
+    .nav {
+        width: 100%; /* На всю ширину */
+        margin-left: 0;
+        padding: 0 10px;
+        box-sizing: border-box;
+    }
+    .nav-head {
+        font-size: 40px; /* Уменьшаем заголовок */
+        line-height: 1.2;
+    }
+    .nav-cvetok {
+        text-align: center; /* Центрируем цветок */
+        margin-top: 20px;
+    }
+    .cvetok {
+        max-width: 90%; /* Чтобы цветок не вылезал за края */
+        height: auto;
+    }
+
+    /* Блок с 14 февраля */
+    .feb {
+        height: auto; /* Убираем фиксированную высоту, чтобы блок тянулся по контенту */
+        min-height: 100vh; /* Минимальная высота на весь экран */
+        padding-bottom: 30px;
+    }
+    .container {
+        width: 95%; /* Контейнер почти на всю ширину */
+        margin: 0 auto; /* Выравниваем по центру, если родитель .feb не выровнен */
+    }
+    .feb-title {
+        font-size: 28px; /* Сильно уменьшаем заголовок */
+        padding-top: 20px;
+    }
+    .feb-text {
+        font-size: 16px; /* Уменьшаем текст */
+        padding-right: 10px;
+    }
+
+    /* Блок "О нас" */
+    .ab {
+        height: auto; /* Убираем фиксированную высоту */
+        padding-bottom: 30px;
+    }
+    .cont {
+        flex-direction: column; /* Ставим Ярика и Ксюшу в колонку */
+    }
+    .ky {
+        width: 100%; /* Каждый блок на всю ширину */
+    }
+    .onas {
+        font-size: 40px; /* Уменьшаем заголовок */
+    }
+    .image {
+        width: 200px; /* Уменьшаем фото */
+        height: 200px;
+    }
+    .line {
+        margin-left: 10%; /* Еще немного пододвигаем линию */
+        width: 80%;
+    }
+}
+
+/* ========== ДЛЯ СОВСЕМ МАЛЕНЬКИХ ТЕЛЕФОНОВ ========== */
+@media (max-width: 480px) {
+    .feb-title {
+        font-size: 24px;
+    }
+    .feb-text {
+        font-size: 15px;
+    }
+    .image {
+        width: 150px; /* Еще меньше фото */
+        height: 150px;
+    }
+    .name {
+        font-size: 35px;
+    }
+    .nav-head {
+        font-size: 30px;
+    }
+    .ss {
+        font-size: 18px;
+    }
+}
